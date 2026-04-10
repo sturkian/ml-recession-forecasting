@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Large/generated data
+data/macro_raw - Copy.csv
+data/.ipynb_checkpoints/
+
+# Pickle files (regenerate by running notebooks)
+oos_results.pkl
+
+# Staging/helper scripts (internal use)
+staged_DE.json
+stage_DE.py
+inject_DE.py
+improvement_C_staged.py
+scrape_tool.txt
+
+# Misc
+Untitled*.ipynb
+equity_regimes_trendfilter.csv
